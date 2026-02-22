@@ -1,0 +1,16 @@
+[
+  {
+    "name": "OpenAI",
+    "feed_url": "https://status.openai.com/history.atom"
+  },
+  {
+    "name": "GitHub",
+    "incidents_url": "https://www.githubstatus.com/api/v2/incidents.json",
+    "summary_url": "https://www.githubstatus.com/api/v2/summary.json"
+  },
+  {
+    "name": "Stripe",
+    "incidents_url": "https://status.stripe.com/api/v2/incidents.json",
+    "summary_url": "https://status.stripe.com/api/v2/summary.json"
+  }
+]
